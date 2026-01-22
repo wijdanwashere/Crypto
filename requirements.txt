@@ -1,0 +1,11 @@
+flask
+flask_sqlalchemy
+psycopg2-binary
+kafka-python
+requests
+python-dotenv
+six
+PyYAML
+jsonpath-ng
+weasyprint
+pandas
